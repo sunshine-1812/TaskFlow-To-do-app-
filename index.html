@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>TaskFlow | To-Do App</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main class="app-container">
+      <!-- Header -->
+      <header class="app-header">
+        <h1>TaskFlow</h1>
+        <p>Organize your day, one task at a time.</p>
+      </header>
+
+      <!-- Task Summary -->
+      <section class="task-summary">
+        <div class="summary-card">
+          <h2 id="total-count">0</h2>
+          <p>Total Tasks</p>
+        </div>
+
+        <div class="summary-card">
+          <h2 id="pending-count">0</h2>
+          <p>Pending</p>
+        </div>
+
+        <div class="summary-card">
+          <h2 id="completed-count">0</h2>
+          <p>Completed</p>
+        </div>
+      </section>
+
+      <!-- Add Task Section -->
+      <section class="task-input-section">
+        <form id="task-form">
+          <input
+            type="text"
+            id="task-input"
+            placeholder="What needs to be done?"
+            autocomplete="off"
+          />
+
+          <button type="submit" id="add-task-btn">+ Add Task</button>
+        </form>
+      </section>
+
+      <!-- Task List Section -->
+      <section class="task-list-section">
+        <div class="section-heading">
+          <h2>My Tasks</h2>
+          <button id="clear-completed-btn">Clear Completed</button>
+        </div>
+
+        <!-- Task Filters -->
+        <div class="task-filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+
+          <button class="filter-btn" data-filter="pending">Pending</button>
+
+          <button class="filter-btn" data-filter="completed">Completed</button>
+        </div>
+
+        <!-- Tasks will be added here using JavaScript -->
+        <ul id="task-list" class="task-list">
+          <li class="empty-message">No tasks yet. Add your first task!</li>
+        </ul>
+      </section>
+
+      <!-- Footer -->
+      <footer class="app-footer">
+        <p>Stay focused. Get things done.</p>
+      </footer>
+    </main>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
